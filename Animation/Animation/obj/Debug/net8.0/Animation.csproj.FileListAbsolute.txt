@@ -1,0 +1,14 @@
+C:\Users\PC\source\repos\Animation\Animation\obj\Debug\net8.0\Animation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\Animation\Animation\obj\Debug\net8.0\Animation.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\Animation\Animation\obj\Debug\net8.0\Animation.AssemblyInfo.cs
+C:\Users\PC\source\repos\Animation\Animation\obj\Debug\net8.0\Animation.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\Animation\Animation\bin\Debug\net8.0\Animation.exe
+C:\Users\PC\source\repos\Animation\Animation\bin\Debug\net8.0\Animation.deps.json
+C:\Users\PC\source\repos\Animation\Animation\bin\Debug\net8.0\Animation.runtimeconfig.json
+C:\Users\PC\source\repos\Animation\Animation\bin\Debug\net8.0\Animation.dll
+C:\Users\PC\source\repos\Animation\Animation\bin\Debug\net8.0\Animation.pdb
+C:\Users\PC\source\repos\Animation\Animation\obj\Debug\net8.0\Animation.dll
+C:\Users\PC\source\repos\Animation\Animation\obj\Debug\net8.0\refint\Animation.dll
+C:\Users\PC\source\repos\Animation\Animation\obj\Debug\net8.0\Animation.pdb
+C:\Users\PC\source\repos\Animation\Animation\obj\Debug\net8.0\Animation.genruntimeconfig.cache
+C:\Users\PC\source\repos\Animation\Animation\obj\Debug\net8.0\ref\Animation.dll
